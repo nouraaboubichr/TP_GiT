@@ -1,8 +1,6 @@
 # TP_GiT
 
-Dépôt utilisé pour le TP Git du cours.
 
-**Auteur :** Nom Prenom
 
 ## Contenu
 
